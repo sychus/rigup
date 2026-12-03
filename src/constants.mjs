@@ -11,7 +11,7 @@ export const CATALOG_PATH = '.claude-plugin/marketplace.json';
 export const PLUGIN_MANIFEST_PATH = '.claude-plugin/plugin.json';
 export const COMPONENT_DIRS = ['skills', 'agents', 'commands'];
 
-// File a plugin may ship at its root to declare what it needs (see README).
+// File a plugin may ship at its root to declare what it needs (see docs/requirements.md).
 export const REQUIREMENTS_FILE = 'requirements.json';
 
 // The marketplace rigup generates for local folders that are not marketplaces themselves.

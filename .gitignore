@@ -1,3 +1,4 @@
 node_modules/
 *.rigup-*.tmp
 .DS_Store
+docs/demo/screens.gif
